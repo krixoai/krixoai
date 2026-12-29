@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Krixo AI Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040811"/>
+      <stop offset="55%" stop-color="#081426"/>
+      <stop offset="100%" stop-color="#050b16"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="55%" stop-color="#00ffa3"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="84%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#00ffa3" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#00e5ff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="17.5" fill="none" stroke="#00e5ff" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Geometric hardware ring emblem -->
+  <g transform="translate(1008, 140)">
+    <circle r="86" fill="none" stroke="#00e5ff" stroke-opacity="0.18" stroke-width="1.5"/>
+    <circle r="68" fill="none" stroke="url(#accent)" stroke-width="2.5" stroke-dasharray="110 38 60 32" stroke-linecap="round"/>
+    <circle r="46" fill="none" stroke="#00ffa3" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="16 14"/>
+    <circle r="10" fill="#00e5ff" fill-opacity="0.9"/>
+    <circle r="18" fill="none" stroke="#00e5ff" stroke-opacity="0.35" stroke-width="1"/>
+  </g>
+
+  <!-- Subtle accent bar -->
+  <rect x="72" y="78" width="54" height="3.5" rx="2" fill="url(#accent)"/>
+
+  <!-- Typography -->
+  <text x="72" y="138" font-family="'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif" font-size="54" font-weight="700" letter-spacing="2" fill="#f0f9ff">KRIXO AI</text>
+  <text x="72" y="178" font-family="'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="18" fill="#7dd3fc" letter-spacing="0.6">AI Automation  ·  BLE Hardware Bridges  ·  Local-First Tools</text>
+  <text x="72" y="216" font-family="'Segoe UI', 'Inter', system-ui, sans-serif" font-size="15" fill="#94a3b8">Engineering practical software that connects everyday hardware with autonomous workflows.</text>
+</svg>
